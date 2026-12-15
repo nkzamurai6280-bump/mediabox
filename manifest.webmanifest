@@ -1,11 +1,1 @@
-{
-  "name": "Mediabox - Video Library",
-  "short_name": "Mediabox",
-  "description": "許可された動画ファイルを保存・管理するPWA",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#111827",
-  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
-}
+{"name":"Mediabox","short_name":"Mediabox","start_url":"./","scope":"./","display":"standalone","background_color":"#0b1020","theme_color":"#111827","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
