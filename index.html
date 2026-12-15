@@ -2,44 +2,40 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111827"><title>Mediabox</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#111827"><title>Mediabox</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#151d30;--line:#2b3852;--txt:#f3f6fc;--muted:#9ba9c1;--blue:#5594ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a2d50 0,transparent 42%),var(--bg);color:var(--txt);font:15px/1.55 system-ui,sans-serif}
-main{max-width:820px;margin:auto;padding:25px 17px 55px}.top{display:flex;align-items:center;gap:12px;margin-bottom:30px}.logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,#397cff,#6d5dfc);display:grid;place-items:center;font-size:22px}.brand{font-size:20px;font-weight:750}.tag{margin-left:auto;color:#7be0bb;border:1px solid #315b51;border-radius:99px;padding:4px 10px;font-size:12px}
-h1{font-size:clamp(27px,5vw,39px);line-height:1.2;margin:0 0 8px}.lead,.muted,.hint{color:var(--muted)}.lead{margin:0 0 24px}.card{background:linear-gradient(145deg,#18233a,#121a2b);border:1px solid var(--line);border-radius:19px;padding:21px;margin:17px 0}
-label{display:block;font-weight:650;margin:0 0 8px}input{width:100%;background:#0c1425;border:1px solid #34425e;border-radius:12px;padding:14px;color:var(--txt);font:inherit;outline:none}input:focus{border-color:var(--blue)}
-button,.btn{border:0;border-radius:11px;padding:12px 15px;background:var(--blue);color:white;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}button.secondary,.btn.secondary{background:#293650;color:#e7edf8}button.danger{background:#4a2635;color:#ffb8c8}.stack{display:grid;gap:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hint{font-size:13px}.notice{border:1px solid #65542e;background:#302817;color:#f5d99c;padding:13px 14px;border-radius:12px;font-size:13px;margin-top:14px}
-.items{display:grid;gap:10px;margin-top:14px}.item{display:flex;gap:12px;align-items:center;background:#0e1729;border:1px solid #26344d;padding:13px;border-radius:14px}.thumb{width:48px;height:48px;flex:none;border-radius:10px;background:#202e49;display:grid;place-items:center}.details{min-width:0;flex:1}.title{font-weight:650;overflow-wrap:anywhere}.sub{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.empty{text-align:center;color:var(--muted);padding:24px 10px;border:1px dashed #34425e;border-radius:14px}.status{min-height:22px;font-size:13px;color:#a9c7ff;margin-top:9px}
-@media(max-width:560px){.card{padding:16px}.item{align-items:flex-start}.item .actions{margin-top:8px}}
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d30;--line:#2b3852;--txt:#f3f6fc;--muted:#9ba9c1;--blue:#5594ff;--green:#2caa83}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a2d50 0,transparent 42%),var(--bg);color:var(--txt);font:15px/1.55 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:25px 17px 55px}.top{display:flex;align-items:center;gap:12px;margin-bottom:30px}.logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,#397cff,#6d5dfc);display:grid;place-items:center;font-size:22px}.brand{font-size:20px;font-weight:750}.tag{margin-left:auto;color:#7be0bb;border:1px solid #315b51;border-radius:99px;padding:4px 10px;font-size:12px}h1{font-size:clamp(27px,5vw,39px);line-height:1.2;margin:0 0 8px}.lead,.muted,.hint{color:var(--muted)}.lead{margin:0 0 24px}.card{background:linear-gradient(145deg,#18233a,#121a2b);border:1px solid var(--line);border-radius:19px;padding:21px;margin:17px 0}label{display:block;font-weight:650;margin:0 0 8px}input{width:100%;background:#0c1425;border:1px solid #34425e;border-radius:12px;padding:14px;color:var(--txt);font:inherit;outline:none}input:focus{border-color:var(--blue)}.buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}button{border:0;border-radius:12px;padding:14px 12px;color:white;font:inherit;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--blue)}button.audio{background:var(--green)}button.secondary{background:#293650;color:#e7edf8}.hint{font-size:13px}.notice{border:1px solid #65542e;background:#302817;color:#f5d99c;padding:13px 14px;border-radius:12px;font-size:13px;margin-top:14px}.status{min-height:23px;color:#a9c7ff;font-size:13px;margin-top:10px}.items{display:grid;gap:10px;margin-top:14px}.item{display:flex;gap:12px;align-items:center;background:#0e1729;border:1px solid #26344d;padding:13px;border-radius:14px}.details{min-width:0;flex:1}.title{font-weight:650;overflow-wrap:anywhere}.sub{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.actions{display:flex;gap:7px;flex-wrap:wrap}.small{padding:8px 11px;font-size:13px}.empty{text-align:center;color:var(--muted);padding:22px;border:1px dashed #34425e;border-radius:14px}@media(max-width:540px){.buttons{grid-template-columns:1fr}.card{padding:16px}.item{align-items:flex-start;flex-wrap:wrap}.actions{width:100%}}
 </style></head>
 <body><main>
 <header class="top"><div class="logo">▶</div><div class="brand">Mediabox</div><div class="tag">PWA</div></header>
-<h1>動画をMP4で保存</h1><p class="lead">ダウンロードが許可された動画ファイルを、端末のダウンロードフォルダへ保存します。</p>
+<h1>動画・音声を保存</h1><p class="lead">対応するファイルURLを入力して、保存したい種類のボタンを押してください。</p>
 <section class="card">
-<label for="url">動画ファイルのURL</label>
-<div class="stack"><input id="url" type="url" placeholder="https://example.com/video.mp4"><button id="download">MP4として端末に保存</button><button id="register" class="secondary">ライブラリにURLを登録</button></div>
+<label for="url">動画または音声ファイルのURL</label>
+<input id="url" type="url" placeholder="https://example.com/media.mp4">
+<div class="buttons">
+<button id="video">▣ 動画ファイルをダウンロード</button>
+<button id="audio" class="audio">♫ 音声ファイルをダウンロード</button>
+</div>
 <div id="status" class="status" aria-live="polite"></div>
-<p class="hint">直接動画ファイルのURLを入力してください。動画ページのURLではなく、MP4などの動画ファイルそのもののURLが必要です。</p>
-<div class="notice">YouTube・ニコニコ動画の通常の視聴ページURLから動画を抽出する機能はありません。各サービスの公式ダウンロード機能、または権利者がMP4保存を許可した直接ファイルURLを使ってください。</div>
+<p class="hint">動画：MP4 / WebM / MOV など　音声：MP3 / M4A / AAC / WAV / OGG など</p>
+<div class="notice">このアプリは、配信元がダウンロードを許可している直接ファイルURLを保存します。YouTube・ニコニコ動画の視聴ページURLから動画や音声を抽出する機能、制限回避機能、動画から音声だけを抜き出す機能はありません。各サービスの公式ダウンロード機能や、権利者が許可したファイルURLを利用してください。</div>
 </section>
-<section class="card"><h2 style="font-size:19px;margin:0">登録したURL</h2><div id="list" class="items"></div></section>
-<section class="card"><h2 style="font-size:18px;margin:0 0 8px">使い方</h2>
-<ol class="muted" style="padding-left:21px"><li>保存が許可された動画の「直接ファイルURL」をコピーします。</li><li>上の入力欄に貼り付けます。</li><li>「MP4として端末に保存」を押します。</li><li>保存確認が表示されたら保存先を選ぶか、端末のダウンロードフォルダを確認します。</li></ol>
-<p class="hint">MP4以外の形式をMP4へ変換する機能ではありません。元動画がMP4である必要があります。配信元がCORSを許可していない場合は、ブラウザの通常ダウンロードへ切り替わります。</p>
-</section><footer class="hint" style="text-align:center">Mediabox · 保存できる動画は配信元とブラウザの仕様に依存します</footer>
+<section class="card"><h2 style="font-size:19px;margin:0">最近使ったURL</h2><div id="list" class="items"></div></section>
+<section class="card"><h2 style="font-size:18px;margin:0 0 8px">使い方</h2><ol class="muted" style="padding-left:21px"><li>ダウンロードが許可された動画または音声ファイルの直接URLをコピー。</li><li>上の入力欄に貼り付け。</li><li>動画なら青いボタン、音声なら緑のボタンを押す。</li><li>ブラウザの保存画面、または端末のダウンロードフォルダを確認。</li></ol><p class="hint">ボタンはファイルの種類を指定して保存を試みます。音声ボタンは音声ファイルURL用で、動画URLを音声に変換するものではありません。サイト側のCORSやダウンロード制限により保存できない場合があります。</p></section>
+<footer class="hint" style="text-align:center">Mediabox · 端末保存向け</footer>
 </main>
 <script>
-const $=s=>document.querySelector(s),KEY='mediabox-items-v2';let items=[];try{items=JSON.parse(localStorage.getItem(KEY)||'[]')}catch{}
-const save=()=>localStorage.setItem(KEY,JSON.stringify(items));
-function filenameFrom(url){try{let n=decodeURIComponent(new URL(url).pathname.split('/').pop()||'video.mp4');if(!/\.mp4$/i.test(n))n='video.mp4';return n.replace(/[\\/:*?"<>|]/g,'_')}catch{return 'video.mp4'}}
-async function downloadMP4(url){const st=$('#status');try{const u=new URL(url);if(!['http:','https:'].includes(u.protocol))throw Error();st.textContent='動画ファイルを取得しています…';let res;try{res=await fetch(url,{mode:'cors'});if(!res.ok)throw Error('fetch');const blob=await res.blob();if(!blob.type.includes('video')&&!/\.mp4($|[?#])/i.test(url))throw Error('動画ファイルではない可能性があります');const object=URL.createObjectURL(blob);const a=document.createElement('a');a.href=object;a.download=filenameFrom(url);document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(object),60000);st.textContent='ダウンロードを開始しました。端末の「ダウンロード」フォルダを確認してください。';}
-catch(e){st.textContent='ブラウザの通常ダウンロードを開きます。保存画面が出ない場合は配信元がダウンロードを制限している可能性があります。';const a=document.createElement('a');a.href=url;a.download=filenameFrom(url);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();}}
-catch{st.textContent='有効な http:// または https:// のURLを入力してください。'}}
-function render(){const root=$('#list');root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">まだ登録されていません。</div>';return}items.forEach((url,i)=>{const row=document.createElement('div');row.className='item';const th=document.createElement('div');th.className='thumb';th.textContent='▶';const d=document.createElement('div');d.className='details';const t=document.createElement('div');t.className='title';t.textContent=filenameFrom(url);const s=document.createElement('div');s.className='sub';s.textContent=url;d.append(t,s);const a=document.createElement('div');a.className='actions';const dl=document.createElement('button');dl.textContent='MP4保存';dl.onclick=()=>downloadMP4(url);const del=document.createElement('button');del.className='danger';del.textContent='削除';del.onclick=()=>{items.splice(i,1);save();render()};a.append(dl,del);row.append(th,d,a);root.append(row)})}
-$('#download').onclick=()=>downloadMP4($('#url').value.trim());
-$('#register').onclick=()=>{const url=$('#url').value.trim();try{const u=new URL(url);if(!['http:','https:'].includes(u.protocol))throw 0;if(!items.includes(url)){items.unshift(url);save();render()}$('#status').textContent='URLをライブラリに登録しました。'}catch{$('#status').textContent='有効なURLを入力してください。'}};
-$('#url').addEventListener('keydown',e=>{if(e.key==='Enter')$('#download').click()});render();
+const $=s=>document.querySelector(s),KEY='mediabox-recent-v3';let recent=[];try{recent=JSON.parse(localStorage.getItem(KEY)||'[]')}catch{}
+const videoExt=/\.(mp4|m4v|webm|mov|ogv)(?:$|[?#])/i,audioExt=/\.(mp3|m4a|aac|wav|ogg|opus|flac)(?:$|[?#])/i;
+function kind(url){try{const h=new URL(url).hostname.replace(/^www\./,'');if(h==='youtube.com'||h.endsWith('.youtube.com')||h==='youtu.be')return 'YouTube';if(h==='nicovideo.jp'||h.endsWith('.nicovideo.jp')||h==='nico.ms')return 'ニコニコ動画';return ''}catch{return ''}}
+function filename(url,type){try{let s=decodeURIComponent(new URL(url).pathname.split('/').pop()||'');if(!s||!/\.[a-z0-9]{2,5}$/i.test(s))s=type==='video'?'video.mp4':'audio.mp3';return s.replace(/[\\/:*?"<>|]/g,'_')}catch{return type==='video'?'video.mp4':'audio.mp3'}}
+async function download(type,url){const st=$('#status');let u;try{u=new URL(url);if(!['http:','https:'].includes(u.protocol))throw 0}catch{st.textContent='有効なhttps://またはhttp://のURLを入力してください。';return}
+const p=kind(url);if(p){st.textContent=p+'の視聴ページURLです。ページURLからの抽出には対応していません。公式に提供されるダウンロード機能を利用してください。';return}
+const ext=type==='video'?videoExt:audioExt;if(!ext.test(u.pathname+u.search)){st.textContent=type==='video'?'動画ファイルの直接URL（MP4/WebM/MOVなど）を入力してください。':'音声ファイルの直接URL（MP3/M4A/WAVなど）を入力してください。';return}
+st.textContent='ダウンロードを開始しています…';const a=document.createElement('a');a.href=url;a.download=filename(url,type);a.rel='noopener';a.target='_blank';document.body.append(a);a.click();a.remove();st.textContent='保存を要求しました。ブラウザのダウンロード一覧または端末のダウンロードフォルダを確認してください。サイト側の設定によっては新しいタブで開く場合があります。';
+if(!recent.includes(url)){recent.unshift(url);recent=recent.slice(0,8);localStorage.setItem(KEY,JSON.stringify(recent));render()}}
+function render(){const root=$('#list');root.innerHTML='';if(!recent.length){root.innerHTML='<div class="empty">まだURLはありません。</div>';return}recent.forEach(url=>{const row=document.createElement('div');row.className='item';const d=document.createElement('div');d.className='details';const t=document.createElement('div');t.className='title';t.textContent=filename(url,videoExt.test(url)?'video':'audio');const s=document.createElement('div');s.className='sub';s.textContent=url;d.append(t,s);const a=document.createElement('div');a.className='actions';const open=document.createElement('button');open.className='secondary small';open.textContent='URLを入力';open.onclick=()=>{$('#url').value=url;window.scrollTo({top:0,behavior:'smooth'})};a.append(open);row.append(d,a);root.append(row)})}
+$('#video').onclick=()=>download('video',$('#url').value.trim());$('#audio').onclick=()=>download('audio',$('#url').value.trim());render();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script></body></html>
